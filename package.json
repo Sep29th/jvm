@@ -1,0 +1,26 @@
+{
+  "name": "jvm",
+  "version": "1.0.0",
+  "bin": {
+    "jvm": "./index.js"
+  },
+  "pkg": {
+    "scripts": [
+      "setup.js",
+      "index.js"
+    ],
+    "targets": [
+      "node18-win-x64"
+    ],
+    "outputPath": "dist"
+  },
+  "scripts": {
+    "build": "pkg .",
+    "postinstall": "node install.js"
+  },
+  "dependencies": {
+    "colors": "^1.4.0",
+    "commander": "^13.1.0",
+    "fs-extra": "^11.3.3"
+  }
+}
